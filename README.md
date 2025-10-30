@@ -1,4 +1,4 @@
-# Callbacks & Higher Order Functions (HOFs)
+7 # Callbacks & Higher Order Functions (HOFs)
 
 - [Reminders](#reminders)
   - [Asking ChatGPT for Help](#asking-chatgpt-for-help)
